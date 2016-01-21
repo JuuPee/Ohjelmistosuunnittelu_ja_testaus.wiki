@@ -70,6 +70,8 @@ Mitä alustavasti tullaan tekemään ja milloin ?
 
 ### Sidosryhmät (Stakeholders)
 
+![](https://www.lucidchart.com/publicSegments/view/436102d2-18b0-4373-b0b5-5ffd3fd7b9b9/image.png)
+
 https://en.wikipedia.org/wiki/Stakeholder_analysis
 
 Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
@@ -89,6 +91,9 @@ Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuo
 
 
 ### Sidosryhmäkartta (Stakeholder map)
+
+
+
 
 ![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
