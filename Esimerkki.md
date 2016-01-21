@@ -2,4 +2,4 @@
 
 * # Tämä on esimerkki kotisivu
 
-[Tästä etusvulle](Etusivu)
+[Tästä etusivulle](Home)
