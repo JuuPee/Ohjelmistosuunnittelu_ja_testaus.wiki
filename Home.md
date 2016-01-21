@@ -1,7 +1,7 @@
 Welcome to the Ohjelmistosuunnittelu_ja_testaus wiki!
 
 
-{Tästä esimekkiin}(Esimerkki)
+[Tästä esimerkkiin](Esimerkki)
 * jajajajajajajajaja
 * jajajajajajajajaja
 * jajajajajajajajaja
