@@ -1,0 +1,1 @@
+[Kurssin github](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/wiki)
