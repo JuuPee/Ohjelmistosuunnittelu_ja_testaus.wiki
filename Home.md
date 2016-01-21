@@ -6,10 +6,7 @@ Welcome to the Ohjelmistosuunnittelu_ja_testaus wiki!
 | eka | toka | kolmas|
 :-----:|:-----:|:-----:|:-----:|
 | | |
-| | |
-| | |
-| | |
-| | |
+
 
 
 * jajajajajajajajaja
