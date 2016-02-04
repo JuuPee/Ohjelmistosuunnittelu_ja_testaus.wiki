@@ -29,7 +29,7 @@
 ### Käyttötapaus 6
 
    * [Tapahtumahistoria](Tapahtumahistoria)
-![](https://www.lucidchart.com/publicSegments/view/cd0e32b2-8644-479b-9937-93b72f8f4021/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/2bbbd022-4069-4cc5-b43c-329055506c84/image.png)
 
 ### Käyttötapaus 7
 
