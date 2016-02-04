@@ -33,12 +33,12 @@
 
 ### Käyttötapaus 7
 
-   * [Esimerkki7](kayttotapaus-pohja)
+   * [Automaattinen ruokinta ja vesi](Automaattinen ruokinta ja vesi)
 
 ### Käyttötapaus 8
 
-   * [Esimerkki8](kayttotapaus-pohja)
+   * [Nakkisinko](Nakkisinko)
 
 ### Käyttötapaus 9
 
-   * [Esimerkki9](kayttotapaus-pohja)
+   * [Radio ja äänitteet](Radio ja äänitteet)
