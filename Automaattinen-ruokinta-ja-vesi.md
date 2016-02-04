@@ -1,4 +1,4 @@
-## Automattinen ruokinta ja vesi
+## Automaattinen ruokinta ja vesi
 
 Lisälaitteena saatavilla oleva automaattinen ruokinta-automaatti, johon käyttäjä voi muokata haluamansa arvot(esimerkiksi ruoan merkki ja määrä).
 
