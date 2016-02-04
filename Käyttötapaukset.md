@@ -30,3 +30,15 @@
 
    * [Esimerkki6](kayttotapaus-pohja)
 ![](https://www.lucidchart.com/publicSegments/view/cd0e32b2-8644-479b-9937-93b72f8f4021/image.jpeg)
+
+### Käyttötapaus 7
+
+   * [Esimerkki7](kayttotapaus-pohja)
+
+### Käyttötapaus 8
+
+   * [Esimerkki8](kayttotapaus-pohja)
+
+### Käyttötapaus 9
+
+   * [Esimerkki9](kayttotapaus-pohja)
