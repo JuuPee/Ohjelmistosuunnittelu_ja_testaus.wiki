@@ -20,15 +20,15 @@
 
 ### Käyttötapaus 4
 
-   * [Esimerkki4](kayttotapaus-pohja)
+   * [Statuksen seuranta](Statuksen seuranta)
 
 ### Käyttötapaus 5
 
-   * [Esimerkki5](kayttotapaus-pohja)
+   * [Videopuhelun aloitus](Videopuhelun aloitus)
 
 ### Käyttötapaus 6
 
-   * [Esimerkki6](kayttotapaus-pohja)
+   * [Tapahtumahistoria](Tapahtumahistoria)
 ![](https://www.lucidchart.com/publicSegments/view/cd0e32b2-8644-479b-9937-93b72f8f4021/image.jpeg)
 
 ### Käyttötapaus 7
