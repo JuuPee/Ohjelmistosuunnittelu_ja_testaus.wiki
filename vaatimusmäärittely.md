@@ -3,15 +3,13 @@
 
 
 
-Dokumentin versionumero ?
+Dokumentin versionumero 1.0
 
 
 
 
 
-### Sisältö
 
-Sisällysluettelo ?
 
 
 
@@ -19,19 +17,16 @@ Sisällysluettelo ?
 
 ### Materiaalin luokittelu
 
-Kuka saa nähdä ?
+Tämä materiaali on C4-ryhmän käytössä oleva PetCapsule-tuotteen vaatimusmäärittely
 
 ### Johdatus
 
-Mikä on tämän dokumentin tehtävä? Mihin se liittyy ? 
+Tämä dokumentti on Ohjelmistosuunnittelu- ja testaus -opintojakson harjoitustyönä täytettävä wikisivu PetCapsule-tuotteen vaatimusmäärittelystä. Sivu sisältää asiakaskertomuksia, tutkimusta, mahdollisia uhkia, riskejä sekä aikatauluja ja itse tuotteen tietoja ja kehitystä.
 
-## Tärkeää tietää
-
-Oleellista lukijalle ?
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
+Dokumentin omistaa ryhmä C4.
 
 ### Priorisointi 
 
