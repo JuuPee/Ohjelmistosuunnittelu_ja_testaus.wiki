@@ -21,3 +21,11 @@
 ### Käyttötapaus 4
 
    * [Esimerkki4](kayttotapaus-pohja)
+
+### Käyttötapaus 5
+
+   * [Esimerkki5](kayttotapaus-pohja)
+
+### Käyttötapaus 6
+
+   * [Esimerkki6](kayttotapaus-pohja)
