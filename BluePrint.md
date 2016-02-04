@@ -2,4 +2,4 @@
 
 ![](https://www.lucidchart.com/publicSegments/view/2e825853-e536-42ee-8f36-74da3bd6f244/image.png)
 
-![](https://www.lucidchart.com/publicSegments/view/6fe551fb-9b2a-4e57-9057-2f52695095fb/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/39f21848-6681-4972-a2af-928a51c2de93/image.jpeg)
