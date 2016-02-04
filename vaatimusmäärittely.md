@@ -69,6 +69,15 @@ Mitä alustavasti tullaan tekemään ja milloin ?
 
 
 [Persoona 1](Persoona 1)
+[Persoona 2](Persoona 2)
+[Persoona 3](Persoona 3)
+[Persoona 4](Persoona 4)
+[Persoona 5](Persoona 5)
+[Persoona 6](Persoona 6)
+[Persoona 7](Persoona 7)
+[Persoona 8](Persoona 8)
+[Persoona 9](Persoona 9)
+[Eläin](Eläin)
 
 https://en.wikipedia.org/wiki/Stakeholder_analysis
 
