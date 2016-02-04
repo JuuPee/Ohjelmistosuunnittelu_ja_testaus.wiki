@@ -2,6 +2,9 @@
 
 Käyttäjä haluaa tietää mitä Pet Capsule häkissä on tapahtunut kuluneena päivänä tai viikkona.
 
+4.2.2016
+Pet Capsule-häkin valvonta
+
 ## Esitiedot/ehdot
 
 Käyttäjällä on toimiva Pet Capsule-häkki, joka on yhdistetty hänen käyttäjätunnukseen.
