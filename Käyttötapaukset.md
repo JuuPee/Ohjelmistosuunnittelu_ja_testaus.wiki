@@ -16,7 +16,7 @@
 
    * [Esimerkki4](kayttotapaus-pohja)
 
-![](https://www.lucidchart.com/publicSegments/view/29550a51-e450-4af2-9bae-9cd08e1721b3/image.png)
+![](https://www.lucidchart.com/publicSegments/view/49b71069-3fbe-4a0b-862c-6ecd080a1cdf/image.png)
 
 ### Käyttötapaus 4
 
