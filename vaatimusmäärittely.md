@@ -177,7 +177,9 @@ ohjelmiston osa-alueita ?
 
 ## Käyttötapaukset
 ![](https://www.lucidchart.com/publicSegments/view/a4017262-e3dc-489a-8540-431af4ba5792/image.png)
-* [Käyttötapaukset](Käyttötapaukset)
+* [Käyttötapaus 1 - Verkkoon liittäminen](usecase1)
+* [Käyttötapaus 2 - Tunnusten tekeminen](usecase2)
+* [Käyttötapaus 3 - Mobiiliappin käyttöönotto](usecase3)
 
 ## Tunnistetut riskit (Risks)
 
@@ -260,4 +262,3 @@ ohjelmiston osa-alueita ?
 ## Standardit ja lähteet
 ### Lähteet
 ### Standardit
-
