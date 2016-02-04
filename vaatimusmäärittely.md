@@ -68,7 +68,7 @@ Mitä alustavasti tullaan tekemään ja milloin ?
 ![](https://www.lucidchart.com/publicSegments/view/436102d2-18b0-4373-b0b5-5ffd3fd7b9b9/image.png)
 
 
-[Persoona 1](Persoona 1)
+[Persoona 1](Persoona 1),
 [Persoona 2](Persoona 2)
 [Persoona 3](Persoona 3)
 [Persoona 4](Persoona 4)
