@@ -29,3 +29,4 @@
 ### Käyttötapaus 6
 
    * [Esimerkki6](kayttotapaus-pohja)
+![](https://www.lucidchart.com/publicSegments/view/cd0e32b2-8644-479b-9937-93b72f8f4021/image.jpeg)
