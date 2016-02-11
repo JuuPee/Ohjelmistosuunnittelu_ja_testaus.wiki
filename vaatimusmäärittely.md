@@ -82,6 +82,8 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ### Asiakaspolku(Customer Journey Maps)
 
+* [Asiakaspolku](BluePrint)
+
 ## Palvelun osa-aluejako (Service Domain areas)
 
 Millaisiin osa-alueiseiin voidaan suunniteltu palvelu jakaa. Alla esimerkkejä
