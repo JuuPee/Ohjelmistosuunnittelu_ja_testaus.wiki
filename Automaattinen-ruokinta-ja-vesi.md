@@ -3,7 +3,7 @@
 Lisälaitteena saatavilla oleva automaattinen ruokinta-automaatti, johon käyttäjä voi muokata haluamansa arvot(esimerkiksi ruoan merkki ja määrä).
 
 
-### Minä
+### Juha-Pekka Tiirikainen
 
   * 4.2.2016 / 1. versio
   * lisälaitteet
