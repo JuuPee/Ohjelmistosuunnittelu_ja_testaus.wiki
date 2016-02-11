@@ -107,11 +107,20 @@ ohjelmiston osa-alueita
 ### Videopuhelu
 
   * Videollinen yhteys häkkiin 
-  * Vaatimukset : 1 - 10 ms viive, käänneltävyys(180 astetta joka suuntaan) 
+  * Vaatimukset : 1 - 10 ms viive, käänneltävyys(180 astetta ylös-alas ja oikealle ja vasemmalle) 
   * Kuva ruudulla, zoom, säädettävä äänenvoimakkuus
   * Prototyyppi näkymä?
   * Tarkistetaan teknisten laitteiden toiminnallisuus
 
+
+### Lisälaiteohjaus toiminto :+1: 
+
+  * Häkkiin voi liittää laitteita
+  * Liitännät, 
+  * Vaatimuksena : 
+  * Osalliset-vaatimukset : :+1:  
+  * Prototyyppi näkymä?
+  * Testauksessa huomioitavaa: 
 
 ### Automaattinen ruokinta
 
@@ -121,15 +130,6 @@ ohjelmiston osa-alueita
   * UI-Näkymä ?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
-
-### Lisälaiteohjaus mahdollisuus :+1: 
-
-  * Häkkiin voi liittää laitteita
-  * Liitännät, 
-  * Vaatimuksena : 
-  * Osalliset-vaatimukset : :+1:  
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa: 
 
 ### Ominaisuus 4 - :+1: 
 
