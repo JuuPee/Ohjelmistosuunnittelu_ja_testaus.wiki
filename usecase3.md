@@ -37,3 +37,6 @@ Käyttäjällä täytyy olla tunnukset tehty PetCapsule-palveluun, ja jotta sove
 Nyt PetCapsulen käyttöönottovaihe on valmis ja palveluita ja sovelluksia voi käyttää.
 
 Toiminto suoritetaan vain kerran, paitsi jos mobiililaitetta vaihdetaan.
+
+### Tämä Use Case myös Sequence diagram-muodossa:
+![](https://www.lucidchart.com/publicSegments/view/9130d7a9-d5cc-4b18-a789-f382458e2420/image.png)
