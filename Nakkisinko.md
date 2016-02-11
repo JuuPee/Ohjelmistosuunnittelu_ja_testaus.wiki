@@ -1,5 +1,6 @@
 ## Nakkisinko
 
+![](https://www.lucidchart.com/publicSegments/view/bc4751ed-2a28-406b-a03a-1f825ed6e373/image.jpeg)
 Lisälaite, jolla käyttäjä voi "ampua" eläimelleen herkkuja, esimerkiksi nakkeja.
 
 
