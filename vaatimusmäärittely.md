@@ -1,19 +1,6 @@
 ## PetCapsule-palvelun vaatimusmäärittely
 
-
-
-
 Dokumentin versionumero 1.0
-
-
-
-
-
-
-
-
-
-
 
 ### Materiaalin luokittelu
 
@@ -22,7 +9,6 @@ Tämä materiaali on C4-ryhmän käytössä oleva PetCapsule-tuotteen vaatimusm�
 ### Johdatus
 
 Tämä dokumentti on Ohjelmistosuunnittelu- ja testaus -opintojakson harjoitustyönä täytettävä wikisivu PetCapsule-tuotteen vaatimusmäärittelystä. Sivu sisältää asiakaskertomuksia, tutkimusta, mahdollisia uhkia, riskejä sekä aikatauluja ja itse tuotteen tietoja ja kehitystä.
-
 
 ### Oikeudet
 
@@ -33,12 +19,12 @@ Oikeudet omistaa PetCapsule Oy.
 Miten taulukoita luetaan
 
 P1 = Erittäin tärkeä, 
-P3 = Oleellinen 
+P3 = Oleellinen ja
 P5 = Triviaali
 
 ### Lyhyt tuote/palvelukuvaus
 
-Mitä määritetyltä palvelulta odotetaan? lyhyesti
+PetCapsule antaa eläinten omistajille mahdollisuuden pitää eläintään silmallä itse poissa kotoa tai esimerkiksi matkoilla ollessaan.
 
 ### Tilaaja
 
