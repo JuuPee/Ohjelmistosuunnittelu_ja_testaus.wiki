@@ -122,16 +122,16 @@ ohjelmiston osa-alueita
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### Lisälaiteohjaus mahdollisuus
+### Lisälaiteohjaus mahdollisuus :+1: 
 
   * Häkkiin voi liittää laitteita
   * Liitännät, 
   * Vaatimuksena : 
-  * Osalliset-vaatimukset : :8ball: 
+  * Osalliset-vaatimukset : :+1:  
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa: 
 
-### Ominaisuus 4
+### Ominaisuus 4 - :+1: 
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
