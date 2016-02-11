@@ -26,7 +26,7 @@ Tämä dokumentti on Ohjelmistosuunnittelu- ja testaus -opintojakson harjoitusty
 
 ### Oikeudet
 
-Dokumentin omistaa ryhmä C4.
+Oikeudet omistaa PetCapsule Oy.
 
 ### Priorisointi 
 
@@ -42,13 +42,12 @@ Mitä määritetyltä palvelulta odotetaan? lyhyesti
 
 ### Tilaaja
 
-Kuka on tilaaja, yhteistiedot ?
-
+Tämän vaatimusmäärittelyn on tilannut PetCapsule Oy.
 
 
 ### Toimittaja
 
-Kuka on toimittaja, yhteistiedot ?
+Vaatimusmäärittelyn toimittaa TTV15S4 ryhmä C4.
 
 ### Aikataulu
 
@@ -79,7 +78,6 @@ Mitä alustavasti tullaan tekemään ja milloin ?
 * [Persoona 9](Persoona 9)
 * [Eläin](Eläin)
 
-https://en.wikipedia.org/wiki/Stakeholder_analysis
 
 Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
 
@@ -113,14 +111,6 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 
 
-### Asiakasprofiilit (Customer Profiles)
-
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
-  * Asiakas 5, 
-  * Asiakas 6
 
 ### Asiakaspolku(Customer Journey Maps)
 
@@ -128,16 +118,15 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 Millaisiin osa-alueiseiin voidaan suunniteltu palvelu jakaa. Alla esimerkkejä
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+Eri sovellusversiot
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
+  * Työpöytäsovellus, PC/MAC
+  * Mobiilisovellus, Android/iOS
 
-ohjelmiston osa-alueita ?
+ohjelmiston osa-alueita
 
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
+  * Hallintapaneeli
+  * Tietokanta-palvelut
   * Käyttöliittymät ?
   * Autentikointi ?
   * Laskutus ?
