@@ -113,7 +113,7 @@ ohjelmiston osa-alueita
   * Tarkistetaan teknisten laitteiden toiminnallisuus
 
 
-### Lisälaiteohjaus toiminto :+1: 
+### Lisälaitteiden ohjaustoiminto :+1: 
 
   * Häkkiin voi liittää laitteita
   * Liitännät, 
