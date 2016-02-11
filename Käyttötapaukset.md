@@ -5,15 +5,15 @@
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](kayttotapaus-pohja)
+   * [Verkkoon liittäminen](usecase1)
 
 ### Käyttötapaus 2
 
-   * [Salasanan vaihto](kayttotapaus-pohja)
+   * [Tunnusten tekeminen](usecase2)
 
 ### Käyttötapaus 3
 
-   * [Esimerkki4](kayttotapaus-pohja)
+   * [Mobiilisovelluksen käyttöönotto](usecase3)
 
 ![](https://www.lucidchart.com/publicSegments/view/8e8f6c79-ad5e-4fa4-b200-24452fccee91/image.png)
 
