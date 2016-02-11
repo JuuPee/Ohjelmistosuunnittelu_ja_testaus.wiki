@@ -5,7 +5,6 @@ Yleiskuvaus
 Käyttäjä lataa PetCapsule -mobiiliapplikaation ja ottaa sen käyttöön tekemillään tunnuksilla.
 
 
-![](https://www.lucidchart.com/publicSegments/view/a4017262-e3dc-489a-8540-431af4ba5792/image.png)
 
 
 ###Laatija	Panu Hakala
@@ -39,4 +38,4 @@ Nyt PetCapsulen käyttöönottovaihe on valmis ja palveluita ja sovelluksia voi 
 Toiminto suoritetaan vain kerran, paitsi jos mobiililaitetta vaihdetaan.
 
 ### Tämä Use Case myös Sequence diagram-muodossa:
-![](https://www.lucidchart.com/publicSegments/view/9130d7a9-d5cc-4b18-a789-f382458e2420/image.png)
+![](https://www.lucidchart.com/publicSegments/view/b7cd3d2c-293d-4a75-a55b-77328d38681e/image.png)
