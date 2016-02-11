@@ -41,16 +41,16 @@ Mitä alustavasti tullaan tekemään ja milloin ?
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+| Projekti alkaa | 10.1.2016 | 30.5.2016 |  | P3 |
+| Sidosryhmä tapaaminen | 13.2.2016 | |  | P4 |
+| Esi-katselmointi | 25.2.2016 | |  | P1 |
+| Vaatimusmäärittely luovutetaan | 25.6.2016 | |  | P1 |
 
 ## Palvelun/ohjelmiston sidosryhmät ja asiakkaat (Service and customers) 
 
 ### Sidosryhmät (Stakeholders)
 
-![](https://www.lucidchart.com/publicSegments/view/436102d2-18b0-4373-b0b5-5ffd3fd7b9b9/image.png)
+
 
 
 * [Persoona 1](Persoona 1)
@@ -65,28 +65,10 @@ Mitä alustavasti tullaan tekemään ja milloin ?
 * [Eläin](Eläin)
 
 
-Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
-
-  * Mungo consulting Oy, Palvelun tarjoaja
-  * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-  * RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-  * TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-  * SuurAsiakasA, NordMan Oy, yritysasiakas
-  * SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-  * AsiakasRyhmäX, eläkeläiset
-  * AsiakasRyhmäZ, maastamuuttajat
-  * Bad Man, kiusantekijä
-  * Snake Consulting Oy, kilpailija
- 
-  
-
 
 ### Sidosryhmäkartta (Stakeholder map)
 
-
-
-
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
+![](https://www.lucidchart.com/publicSegments/view/436102d2-18b0-4373-b0b5-5ffd3fd7b9b9/image.png)
 
 ### Yleinen palvelun asiakaspolku (General Customer Journey)
 
