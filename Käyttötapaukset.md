@@ -2,7 +2,7 @@
 
 ### Tärkeimmät käyttötapaukset kuvana
 
-
+![](https://www.lucidchart.com/publicSegments/view/a4017262-e3dc-489a-8540-431af4ba5792/image.png)
 ### Käyttötapaus 1
 
    * [Verkkoon liittäminen](usecase1)
