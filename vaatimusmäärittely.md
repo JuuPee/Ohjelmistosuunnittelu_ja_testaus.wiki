@@ -104,27 +104,32 @@ ohjelmiston osa-alueita
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-### Ominaisuus 1
+### Videopuhelu
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Videollinen yhteys häkkiin 
+  * Vaatimukset : 1 - 10 ms viive, käänneltävyys(180 astetta joka suuntaan) 
+  * Kuva ruudulla, zoom, säädettävä äänenvoimakkuus
+  * Prototyyppi näkymä?
+  * Tarkistetaan teknisten laitteiden toiminnallisuus
 
-### Ominaisuus 2
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+### Automaattinen ruokinta
 
-### Ominaisuus 3
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Ruokintalaite
+  * Vaatimuksena : täsmällisyys(määrät ja aika)
+  * lusikka/lapio, annostelija
   * UI-Näkymä ?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
+
+### Lisälaiteohjaus mahdollisuus
+
+  * Häkkiin voi liittää laitteita
+  * Liitännät, 
+  * Vaatimuksena : 
+  * Osalliset-vaatimukset : :8ball: 
+  * Prototyyppi näkymä?
+  * Testauksessa huomioitavaa: 
 
 ### Ominaisuus 4
 
