@@ -22,7 +22,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-*[jaa](https://www.fluidui.com/editor/live/preview/p_bZpgtZMFLKqvTy3oWphyQdilT4zrE1TM.1457622956989)
+*[Applikaation esimerkkitoiminta](https://www.fluidui.com/editor/live/preview/p_bZpgtZMFLKqvTy3oWphyQdilT4zrE1TM.1457622956989)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
