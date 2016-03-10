@@ -131,13 +131,11 @@ ohjelmiston osa-alueita
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 4 - :+1: 
+### Mobiiliapplikaatio - :+1: 
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Videopuhelu, ruokinta, status
+  * Kirjautuminen käyttäjätunnuksilla, unohtuneen salasanan palautus, videopuhelu, nakkisinko, statuksen seuranta.
+
 
 ## Käyttötapaukset (Use Cases)
 
