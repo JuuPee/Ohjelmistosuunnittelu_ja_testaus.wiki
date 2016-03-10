@@ -18,7 +18,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * _Käyttäjänä haluan, että voin antaa eläimelleni herkkuja, vaikka en itse kotona olisikaan._
 * _Ylläpitäjänä haluan, sinko on helppo ylläpidettävä._
-#3
+
 
 ### Käyttöliittymänäkymä/mock
 
