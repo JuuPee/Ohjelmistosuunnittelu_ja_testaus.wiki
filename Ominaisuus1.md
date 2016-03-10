@@ -1,7 +1,7 @@
 ### Ominaisuus : Mobiilisovellus
-### Ominaisuuden vastuuhenkilö: Panu Hakala
+# Ominaisuuden vastuuhenkilö: Panu Hakala
 Status: Hyväksytty
-Kuvaus
+* Kuvaus
 
 Petcapsuleen pääsee käsiksi mobiililaitteella, johon kirjaudutaan PetCapsule-tunnuksilla ja josta voi seurata Capsulen statusta, aloittaa videopuhelun ja ruokkia eläintä Nakkisingolla™. 
 
