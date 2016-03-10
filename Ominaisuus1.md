@@ -36,7 +36,7 @@ Mockup-käyttöliittymänäkymä:
 Testauksessa huomioitavaa:
 
 Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-Status/Aikataulu/Roadmap
+
 
 Status	
-Hyväksytty/ Hylätty
+Hyväksytty
