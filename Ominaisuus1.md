@@ -5,28 +5,32 @@ Kuvaus
 
 Petcapsuleen pääsee käsiksi mobiililaitteella, johon kirjaudutaan PetCapsule-tunnuksilla ja josta voi seurata Capsulen statusta, aloittaa videopuhelun ja ruokkia eläintä Nakkisingolla™. 
 
-*** [Käyttötapaukset] (Käyttötapaukset)
+[Käyttötapaukset] (Käyttötapaukset)
 
 
 
 Alustavat käyttäjätarinat (User Storys)
 
-Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon
-Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
-Käyttöliittymänäkymä/mock
-
+Käyttäjänä haluan, että salasanan saa palautettua jos sen unohtaa.
+Käyttäjänä haluan, että sovelluksen käyttö on mahdollimman helppoa ja yksinkertaista.
 
 
 Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-Tervehdysviesti on pääkäyttäjän muokattavissa
+Sovellus on mahdollisimman yksinkertainen jotta kaikenlaiset käyttäjät osaavat käyttää sitä.
+Salasanan saa palautettua sähköpostiin
+
 Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-Uuden tervehdysviestin generointi saa kestää < 0.5 s
+Kirjautuminen ei saa kestää yli 5s.
+
 Ominaisuuteen liittyvät rajaukset
 
-Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+Voi olla kirjautunut vain yhdellä tunnuksella.
+
+
+Mockup-käyttöliittymänäkymä:
+![](https://www.fluidui.com/editor/live/preview/p_MOlauL7NRKnGeSxGIq1Ec4dshMPooV4e.1457621028853)
 Testauksessa huomioitavaa:
 
 Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
