@@ -11,7 +11,7 @@ Mahdollisten lisälaitteiden ohjauksen mahdollistava laite. Esimerkiksi nakkisin
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](https://www.lucidchart.com/publicSegments/view/bc4751ed-2a28-406b-a03a-1f825ed6e373/image.jpeg)
+* [Nakkisinko](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Nakkisinko)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
