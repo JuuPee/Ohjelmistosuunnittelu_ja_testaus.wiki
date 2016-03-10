@@ -5,7 +5,7 @@ Kuvaus
 
 Petcapsuleen pääsee käsiksi mobiililaitteella, johon kirjaudutaan PetCapsule-tunnuksilla ja josta voi seurata Capsulen statusta, aloittaa videopuhelun ja ruokkia eläintä Nakkisingolla™. 
 
-*[Käyttötapaukset] (Käyttötapaukset)
+*** [Käyttötapaukset] (Käyttötapaukset)
 
 
 
