@@ -131,7 +131,7 @@ ohjelmiston osa-alueita
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### Mobiiliapplikaatio - :+1: 
+### [Mobiilisovellus](Ominaisuus1) - :+1: 
 
   * Videopuhelu, ruokinta, status
   * Kirjautuminen käyttäjätunnuksilla, unohtuneen salasanan palautus, videopuhelu, nakkisinko, statuksen seuranta.
