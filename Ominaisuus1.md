@@ -1,5 +1,5 @@
-Ominaisuus : Mobiilisovellus
-Ominaisuuden vastuuhenkilö: Panu Hakala
+### Ominaisuus : Mobiilisovellus
+### Ominaisuuden vastuuhenkilö: Panu Hakala
 Status: Hyväksytty
 Kuvaus
 
