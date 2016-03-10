@@ -9,31 +9,31 @@ Petcapsuleen pääsee käsiksi mobiililaitteella, johon kirjaudutaan PetCapsule-
 
 
 
-Alustavat käyttäjätarinat (User Storys)
+### Alustavat käyttäjätarinat (User Storys)
 
 Käyttäjänä haluan, että salasanan saa palautettua jos sen unohtaa.
 Käyttäjänä haluan, että sovelluksen käyttö on mahdollimman helppoa ja yksinkertaista.
 
 
-Ominaisuuteen liittyvät toiminnalliset vaatimukset
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 Sovellus on mahdollisimman yksinkertainen jotta kaikenlaiset käyttäjät osaavat käyttää sitä.
 Salasanan saa palautettua sähköpostiin
 
-Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 Kirjautuminen ei saa kestää yli 5s.
 
-Ominaisuuteen liittyvät rajaukset
+### Ominaisuuteen liittyvät rajaukset
 
 Voi olla kirjautunut vain yhdellä tunnuksella.
 
 
-Mockup-käyttöliittymänäkymä:
+### Mockup-käyttöliittymänäkymä:
 [Käyttöliittymä](https://www.fluidui.com/editor/live/preview/p_MOlauL7NRKnGeSxGIq1Ec4dshMPooV4e.1457621028853)
 
 
-Testauksessa huomioitavaa:
+### Testauksessa huomioitavaa:
 
 Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 
