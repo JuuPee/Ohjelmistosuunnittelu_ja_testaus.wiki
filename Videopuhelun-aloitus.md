@@ -14,8 +14,9 @@ Käyttäjällä on asennettuna Pet Capsule mobiilisovellus.
 
 * 1. Käyttäjä käynnistää Pet Capsule mobiilisovelluksen.
 * 2. Käyttäjä kirjautuu sovellukseen omalla tunnuksellaan.
-* 3. Käyttäjä valitsee sovelluksesta Puhelu välilehden.
-* 4. Käyttäjä painaa Aloita videopuhelu painiketta.
+* 3. Käyttäjä painaa Videopuhelun aloitus painiketta.
+* 4. Käyttäjä valitsee lemmikkinsä jolle haluaa soittaa (lemmikkejä voi selata ruutua pyyhkäisemällä).
+* 5. Käyttäjä painaa Soita painiketta.
 
 ## Poikkeukset
 
