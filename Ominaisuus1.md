@@ -19,6 +19,7 @@ Käyttäjänä haluan, että sovelluksen käyttö on mahdollimman helppoa ja yks
 
 Sovellus on mahdollisimman yksinkertainen jotta kaikenlaiset käyttäjät osaavat käyttää sitä.
 Salasanan saa palautettua sähköpostiin
+Sovellukseen voi kirjautua Facebook-tunnuksilla
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
