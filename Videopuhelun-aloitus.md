@@ -18,6 +18,8 @@ Käyttäjällä on asennettuna Pet Capsule mobiilisovellus.
 * 4. Käyttäjä valitsee lemmikkinsä jolle haluaa soittaa (lemmikkejä voi selata ruutua pyyhkäisemällä).
 * 5. Käyttäjä painaa Soita painiketta.
 
+[Mockup](https://www.fluidui.com/editor/live/preview/p_Ty5JhW4Ryw4T642eUSJwQsMLneCoNmLh.1458222456475)
+
 ## Poikkeukset
 
 * P1. Jos Pet Capsule häkki ei ole kytkettynä verkkoon niin videopuhelua ei voi aloittaa.
