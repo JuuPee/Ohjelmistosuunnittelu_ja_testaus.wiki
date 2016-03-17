@@ -31,7 +31,7 @@ Voi olla kirjautunut vain yhdellä tunnuksella.
 
 
 ### Mockup-käyttöliittymänäkymä:
-[Käyttöliittymä](https://www.fluidui.com/editor/live/preview/p_MOlauL7NRKnGeSxGIq1Ec4dshMPooV4e.1457621028853)
+[Käyttöliittymä](https://www.fluidui.com/editor/live/preview/p_MOlauL7NRKnGeSxGIq1Ec4dshMPooV4e.1458220910055)
 
 
 ### Testauksessa huomioitavaa:
