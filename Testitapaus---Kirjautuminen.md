@@ -1,4 +1,4 @@
-# Testitapaus 1 - Kirjautuminen
+# Testitapaus  - Kirjautuminen
 
 * Testitapauksen suunnittelija: phakala
 * Testitapauksen hyväksyjä: phakala
