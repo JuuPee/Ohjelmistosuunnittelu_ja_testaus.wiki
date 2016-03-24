@@ -1,9 +1,10 @@
 # Testitapaus 1 - Kirjautuminen
 
-Testitapauksen suunnittelija: phakala
-Testitapauksen hyväksyjä: phakala
-Luontipvm : 24.3.2015
-Päivityshistoria
+* Testitapauksen suunnittelija: phakala
+* Testitapauksen hyväksyjä: phakala
+* Luontipvm : 24.3.2015
+
+#### Päivityshistoria
 
 versio 0.1 - 26.06.2015 - phakala - testitapaus luotu
 
