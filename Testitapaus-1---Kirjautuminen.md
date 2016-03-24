@@ -17,7 +17,7 @@ Testataan että sovelluksella ei mene kirjautumiseen liian pitkää aikaa ja ett
 
 Linkit
 
-Käyttötapaus: [](usecase2)
+Käyttötapaus: [usecase2](usecase2)
 Ominaisuus: [Ominaisuus1](Ominaisuus1)
 
 Alkutilanne (Pre-state):
