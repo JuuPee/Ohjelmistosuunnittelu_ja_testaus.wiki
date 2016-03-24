@@ -9,7 +9,7 @@ Petcapsuleen pääsee käsiksi mobiililaitteella, johon kirjaudutaan PetCapsule-
 
 
 
-### Alustavat käyttäjätarinat (User Storys)
+### Alustavat käyttäjätarinat (User Stories)
 
 Käyttäjänä haluan, että salasanan saa palautettua jos sen unohtaa.
 Käyttäjänä haluan, että sovelluksen käyttö on mahdollimman helppoa ja yksinkertaista.
