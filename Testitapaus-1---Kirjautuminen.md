@@ -6,7 +6,8 @@
 
 #### Päivityshistoria
 
-versio 0.1 - 26.06.2015 - phakala - testitapaus luotu
+versio 1.0 - 23.3.2016 - phakala - testitapaus hyväksytty
+versio 0.1 - 23.3.2016 - phakala - testitapaus luotu
 
 ### Testin kuvaus
 
