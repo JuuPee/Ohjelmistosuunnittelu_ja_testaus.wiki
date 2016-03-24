@@ -36,8 +36,8 @@
 
 ### Käyttötapaus 8
 
-   * [Nakkisinko](Nakkisinko)
+   * [Nakkisinko](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Nakkisinko-(use-case))
 
 ### Käyttötapaus 9
 
-   * [Radio ja äänitteet](Radio ja äänitteet)
+   * [Radio ja äänitteet](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Radio-ja-%C3%A4%C3%A4nitteet-(use-case))
