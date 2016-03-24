@@ -47,5 +47,5 @@ esim
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Singon nopeus ja tarkkuus ovat riittävät 
-FAIL Singon nopeutta ja tarkkuutta on säädettävä
+PASS Singon nopeus on riittävä 
+FAIL Singon nopeutta on säädettävä
