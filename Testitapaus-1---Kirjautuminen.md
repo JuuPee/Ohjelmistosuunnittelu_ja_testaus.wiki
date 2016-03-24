@@ -34,8 +34,8 @@ Palvelu saavutettavissa, Pet Capsule-tunnukset luotu ja Facebook-tunnukset linka
 ### Huomioitava testin aikana
 
 
-Huomioi: Kirjautuessa käyttäjän nimi tulee näkyviin päävalikkonäkymään.
-Huomioi: Kirjautuminen ei onnistu jos Facebook-tiliä ei ole linkitetty Pet Capsule-tunnuksiin
+* Huomioi: Kirjautuessa käyttäjän nimi tulee näkyviin päävalikkonäkymään.
+* Huomioi: Kirjautuminen ei onnistu jos Facebook-tiliä ei ole linkitetty Pet Capsule-tunnuksiin
 
 ### Testin lopputilanne (End-State)
 
