@@ -32,7 +32,7 @@
 
 ### Käyttötapaus 7
 
-   * [Automaattinen ruokinta ja vesi](Automaattinen ruokinta ja vesi)
+   * [Automaattinen ruokinta ja vesi](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Automaattinen-ruokinta-ja-vesi-(use-case))
 
 ### Käyttötapaus 8
 
