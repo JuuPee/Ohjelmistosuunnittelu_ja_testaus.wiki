@@ -24,7 +24,7 @@ Käyttäjällä on oltava vähintään 1 PetCapsule-tuote jonka ID:llä tunnukse
   * 2	Valitaan yläkulmasta Sign up
   * 3	Annetaan PetCapsulen ID, joka lukee tuotteen kyljessä (P1)
   * 4	Luodaan käyttäjätunnus ja salasana, muut tarvittavat tiedot (nimi, sposti, pnro, osoite jne)
-  * 5	Linkitetään tarvittaessa muitakin PetCapsuleita niiden ID:llä samoille tunnuksille.
+  * 5	Linkitetään tarvittaessa muitakin PetCapsuleita niiden ID:llä samoille tunnuksille. Myös Facebook-tilin linkittäminen mahdollinen
   * 6   Tunnukset ovat nyt luotu, PetCapsule appeja voi nyt käyttää tunnuksilla.
 
 ### Poikkeukset
