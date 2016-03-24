@@ -1,4 +1,4 @@
-Testitapaus 1 - Kirjautuminen
+# Testitapaus 1 - Kirjautuminen
 
 Testitapauksen suunnittelija: phakala
 Testitapauksen hyväksyjä: phakala
@@ -7,11 +7,11 @@ Päivityshistoria
 
 versio 0.1 - 26.06.2015 - phakala - testitapaus luotu
 
-Testin kuvaus
+### Testin kuvaus
 
 Tarkistetaan että kirjautuminen ei vie yli 5s ja Facebook-kirjautuminen onnistuu.
 
-Testin tavoite
+### Testin tavoite
 
 Testataan että sovelluksella ei mene kirjautumiseen liian pitkää aikaa ja että Facebook-tunnuksilla pääsee sovellukseen.
 
