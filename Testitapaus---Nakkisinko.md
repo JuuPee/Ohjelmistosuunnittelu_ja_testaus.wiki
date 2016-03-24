@@ -21,7 +21,7 @@ Tarkistetaan, että sinko toimii suunnitellusti. Sinkoa on testattava valvotuiss
 
   * Vaatimus: [REQID0001]() Nakkisingon on oltava tarpeeksi tarkka.
   * Vaatimus: [REQID0002]() Nakkisingon on oltava tarpeeksi voimakas, mutta ei liian voimakas.
-  * Käyttötapaus: [https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Nakkisinko-(use-case)](Nakkisingon use case)
+  * Käyttötapaus: [](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Nakkisinko-(use-case))
   * Ominaisuus: [https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/T%C3%A4rkeimm%C3%A4t-ominaisuudet-%22Lis%C3%A4laitteiden-ohjaustoiminto%22](Ominaisuus - Lisälaitteiden ohjaustoiminto)
 
 ### Alkutilanne (Pre-state): 
