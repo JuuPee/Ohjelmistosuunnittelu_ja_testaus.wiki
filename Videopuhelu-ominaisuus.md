@@ -14,10 +14,10 @@ Mahdollisuus videopuheluun.
 ### Alustavat käyttäjätarinat (User Storys)
 
 * Käyttäjänä haluan että voin:
- -valita mille lemmikilleni soitan.
- -säätää videopuhelun äänenvoimakkuutta.
- -zoomata.
- -käännellä kameraa.
+ * valita mille lemmikilleni soitan.
+ * säätää videopuhelun äänenvoimakkuutta.
+ * zoomata.
+ * käännellä kameraa.
 
 * Ylläpitäjänä haluan että voin soittaa videopuhelun muutamalla painalluksella.
 
