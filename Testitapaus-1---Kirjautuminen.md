@@ -17,8 +17,8 @@ Testataan että sovelluksella ei mene kirjautumiseen liian pitkää aikaa ja ett
 
 ### Linkit
 
-Käyttötapaus: [usecase2](usecase2)
-Ominaisuus: [Ominaisuus1](Ominaisuus1)
+* Käyttötapaus: [usecase2](usecase2)
+* Ominaisuus: [Ominaisuus1](Ominaisuus1)
 
 ### Alkutilanne (Pre-state):
 
@@ -26,10 +26,10 @@ Palvelu saavutettavissa, Pet Capsule-tunnukset luotu ja Facebook-tunnukset linka
 
 ### Testiaskeleet (Test Steps)
 
-*Avaa sovellus
-*Kirjaudu Facebook-tunnuksilla, syötä tunnukset/salasana
-*Mittaa kirjaantumiseen kuluva aika
-*Kirjaudu ulos palvelusta
+* Avaa sovellus
+* Kirjaudu Facebook-tunnuksilla, syötä tunnukset/salasana
+* Mittaa kirjaantumiseen kuluva aika
+* Kirjaudu ulos palvelusta
 
 ### Huomioitava testin aikana
 
