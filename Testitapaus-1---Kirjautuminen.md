@@ -26,10 +26,10 @@ Palvelu saavutettavissa, Pet Capsule-tunnukset luotu ja Facebook-tunnukset linka
 
 ### Testiaskeleet (Test Steps)
 
-Avaa sovellus
-Kirjaudu Facebook-tunnuksilla, syötä tunnukset/salasana
-Mittaa kirjaantumiseen kuluva aika
-Kirjaudu ulos palvelusta
+*Avaa sovellus
+*Kirjaudu Facebook-tunnuksilla, syötä tunnukset/salasana
+*Mittaa kirjaantumiseen kuluva aika
+*Kirjaudu ulos palvelusta
 
 ### Huomioitava testin aikana
 
