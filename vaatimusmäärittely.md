@@ -110,17 +110,14 @@ ohjelmiston osa-alueita
 ### Lisälaitteiden ohjaustoiminto 
 
   * Häkkiin voi liittää laitteita ja ohjata/käyttää niitä 
-  * Vaatimuksena :
-  * liitettävien laitteiden asennus onnistuu kotona 
+  * Vaatimuksena : liitettävien laitteiden asennus onnistuu kotona 
   * Testauksessa huomioitavaa: 
-  * 
 
-### Automaattinen ruokinta
+### [Automaattinen ruokinta]()
 
   * Ruokintalaite
   * Vaatimuksena : täsmällisyys(määrät ja aika)
   * Testauksessa huomioitavaa : 
-  * 
 
 ### [Mobiilisovellus](Ominaisuus1) - 
 
