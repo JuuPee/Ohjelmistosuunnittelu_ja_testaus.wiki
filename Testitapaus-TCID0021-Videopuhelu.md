@@ -43,5 +43,5 @@
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Videopuhelun aloittamiseen meni =< 3 painallusta
-FAIL Videopuhelun aloittamiseen meni  > 3 painallusta
+* PASS Videopuhelun aloittamiseen meni =< 3 painallusta
+* FAIL Videopuhelun aloittamiseen meni  > 3 painallusta
