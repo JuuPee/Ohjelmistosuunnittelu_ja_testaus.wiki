@@ -101,6 +101,7 @@ ohjelmiston osa-alueita
   * Videopuhelu, ruokinta, status
   * Kirjautuminen käyttäjätunnuksilla, unohtuneen salasanan palautus, videopuhelu, nakkisinko, statuksen seuranta.
 
+###
 
 ## Käyttötapaukset (Use Cases)
 
