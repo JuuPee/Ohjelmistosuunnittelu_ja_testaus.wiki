@@ -100,9 +100,9 @@ ohjelmiston osa-alueita
 
 ### [Automaattinen ruokinta](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Automaattinen-ruokinta-ja-vesi-(use-case))
 
-  * Ruokintalaite
-  * Vaatimuksena : täsmällisyys(määrät ja aika)
-  * Testauksessa huomioitavaa : 
+  * Automaatinen ruokintalaite
+  * Antaa elukallesi ruokaa määrittelemäsi määrän määrittelemääsi aikaan.
+ 
 
 ### [Mobiilisovellus](Ominaisuus1) 
 
