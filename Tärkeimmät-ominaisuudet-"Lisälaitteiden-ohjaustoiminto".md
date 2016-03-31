@@ -27,6 +27,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
+* Liitettävien laitteiden asennus onnistuu kotona
 * Käyttäjä näkee tarvittaessa ruudulla eläimensä, kun haluaa antaa tälle herkkuja.
 
 
