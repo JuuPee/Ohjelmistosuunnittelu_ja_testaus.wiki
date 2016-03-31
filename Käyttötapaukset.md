@@ -8,27 +8,16 @@
 
 ![](https://www.lucidchart.com/publicSegments/view/8e8f6c79-ad5e-4fa4-b200-24452fccee91/image.png)
 
-### Käyttötapaus 4
+### PetCapsulen valvonta
 
-   * [Statuksen seuranta](Statuksen seuranta)
+   * [Statuksen seuranta](Statuksen seuranta (use case))
+   * [Videopuhelun aloitus](Videopuhelun aloitus (use case))
+   * [Tapahtumahistoria](Tapahtumahistoria (use case))
 
-### Käyttötapaus 5
-
-   * [Videopuhelun aloitus](Videopuhelun aloitus)
-
-### Käyttötapaus 6
-
-   * [Tapahtumahistoria](Tapahtumahistoria)
 ![](https://www.lucidchart.com/publicSegments/view/2bbbd022-4069-4cc5-b43c-329055506c84/image.png)
 
-### Käyttötapaus 7
+### PetCapsulen hallinta
 
    * [Automaattinen ruokinta ja vesi](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Automaattinen-ruokinta-ja-vesi-(use-case))
-
-### Käyttötapaus 8
-
-   * [Nakkisinko](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Nakkisinko-(use-case))
-
-### Käyttötapaus 9
-
+ * [Nakkisinko](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Nakkisinko-(use-case))
    * [Radio ja äänitteet](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Radio-ja-%C3%A4%C3%A4nitteet-(use-case))
