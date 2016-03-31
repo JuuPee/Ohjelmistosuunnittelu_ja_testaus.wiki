@@ -8,19 +8,12 @@ Tämä materiaali on C4-ryhmän käytössä oleva PetCapsule-tuotteen vaatimusm�
 
 ### Johdatus
 
-Tämä dokumentti on Ohjelmistosuunnittelu- ja testaus -opintojakson harjoitustyönä täytettävä wikisivu PetCapsule-tuotteen vaatimusmäärittelystä. Sivu sisältää asiakaskertomuksia, tutkimusta, mahdollisia uhkia, riskejä sekä aikatauluja ja itse tuotteen tietoja ja kehitystä.
+Tämä dokumentti on Ohjelmistosuunnittelu- ja testaus -opintojakson harjoitustyönä täytettävä wikisivu PetCapsule-tuotteen vaatimusmäärittelystä. Sivu sisältää asiakaskertomuksia sekä aikatauluja ja itse tuotteen tietoja ja kehitystä.
 
 ### Oikeudet
 
 Oikeudet omistaa PetCapsule Oy.
 
-### Priorisointi 
-
-Miten taulukoita luetaan
-
-P1 = Erittäin tärkeä, 
-P3 = Oleellinen ja
-P5 = Triviaali
 
 ### Lyhyt tuote/palvelukuvaus
 
@@ -117,16 +110,16 @@ ohjelmiston osa-alueita
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001| Nakkisingon ammus ei lävistä koiraa. | Toiminnnallinen | Nakkisinko Lisälaite | JP | P1
+| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | 
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+|VAT0001| Nakkisingon ammus ei lävistä koiraa. | Toiminnnallinen | Nakkisinko Lisälaite | JP | 
 |VAT0002|  |  |  |  |
 |VAT0003|  |  |  |  |
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen |
+|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAL0201|  |  |  |  |
 |VAL0202|  |  |  |  |
 |VAL0203|  |  |  |  |
