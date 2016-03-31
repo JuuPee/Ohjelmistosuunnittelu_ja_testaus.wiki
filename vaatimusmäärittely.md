@@ -114,7 +114,7 @@ ohjelmiston osa-alueita
   * Vaatimuksena : täsmällisyys(määrät ja aika)
   * Testauksessa huomioitavaa : 
 
-### [Mobiilisovellus](Ominaisuus1) - 
+### [Mobiilisovellus](Ominaisuus1) 
 
   * Videopuhelu, ruokinta, status
   * Kirjautuminen käyttäjätunnuksilla, unohtuneen salasanan palautus, videopuhelu, nakkisinko, statuksen seuranta.
