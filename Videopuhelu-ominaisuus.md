@@ -5,11 +5,11 @@
 
 ### Kuvaus
 
-Mahdollisuus videopuheluun.
+Mahdollisuus videopuheluun PetCapsule-häkin kanssa.
 
 ### Käyttötapaukset (Use Cases)
 
-* [Use Case 1](Videopuhelun aloitus)
+* [Videopuhelun aloitus](Videopuhelun aloitus)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
@@ -28,8 +28,9 @@ Mahdollisuus videopuheluun.
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee ja kuulee lemmikin.
-* Käyttäjä voi valita mille lemmikille soittaa.
+* Käyttäjä näkee lemmikin
+* Käyttäjä kuulee lemmikin.
+* Käyttäjä voi valita mille lemmikille soittaa, jos useita PetCapsule-häkkejä.
 * Käänneltävyys(180 astetta ylös-alas ja oikealle ja vasemmalle).
 * Zoom.
 * Säädettävä äänenvoimakkuus.
@@ -38,7 +39,6 @@ Mahdollisuus videopuheluun.
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Videopuhelun latautuminen saa kestää enintään 10 s.
-* 1 - 10 ms viive
 
 ### Ominaisuuteen liittyvät rajaukset
 
@@ -46,7 +46,7 @@ Mahdollisuus videopuheluun.
 
 ### Testauksessa huomioitavaa:
 
-* Videopuhelun latautumiseen ja viiveeseen vaikuttavat asiat.
+* Videopuhelun latautumiseen vaikuttavat asiat.
 
 ### Status/Aikataulu/Roadmap
 
