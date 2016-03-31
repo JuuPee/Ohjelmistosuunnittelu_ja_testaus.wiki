@@ -19,7 +19,7 @@ Tarkistetaan, että automaattinen ruokinta toimii halutusti. Sinkoa on testattav
 
 ### Linkit
 
-  * Vaatimus: [REQID0001]() Nakkisingon on oltava tarpeeksi voimakas, mutta ei liian voimakas.
+  * Vaatimus: Automaatin tulee olla täsmällinen, niin ajallisesti kuin määrällisestikin.
   * Käyttötapaus: [Nakkisinko](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Nakkisinko-(use-case))
   * Ominaisuus: [Ominaisuus - Lisälaitteiden ohjaustoiminto](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/T%C3%A4rkeimm%C3%A4t-ominaisuudet-%22Lis%C3%A4laitteiden-ohjaustoiminto%22)
 
@@ -29,11 +29,13 @@ PetCapsulen ruoka- ja vesikupit ovat tyhjät, automaattiin on määritelty annet
 
 ### Testiaskeleet (Test Steps)
 
-Toista seuraavat testiaskeleet automaatilla
- 1. Asetetaan automaatille aika, jolloin sen kuuluu toimia.
- 2. Odotetaan, että automaatti hoitaa hommansa.
- 3. Mittaa annetut määrät.
- 4. Palauta automaatti alkutilaan/toimintavalmiiksi.
+## Toista seuraavat testiaskeleet singon voimakkuusasteilla 50% ja 100%
+| Askel | Toiminta | Lopputulos  | 
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 1. | Asetetaan automaatille aika, jolloin sen kuuluu toimia. | Aika ja määrät asetettu.  |
+| 2. | Odotetaan, että automaatti hoitaa hommansa. | Automaatti toimii. |
+| 3. | Mittaa annetut määrät. | Määrät mitattu ja todettu oikeiksi. |
+| 4. | Palauta automaatti alkutilaan/toimintavalmiiksi. | Automaatti alkutilassa. |
 
 ### Huomioitava testin aikana
 
