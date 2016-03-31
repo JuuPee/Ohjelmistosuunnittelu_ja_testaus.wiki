@@ -50,8 +50,8 @@ Mahdollisuus videopuheluun PetCapsule-häkin kanssa.
 
 ### Testit
 
-[Teestitapaus TCID0021](Testitapaus TCID0021 Videopuhelu)
-[Teestitapaus TCID0022](Testitapaus TCID0022 Videopuhelu)
+* [Testitapaus TCID0021](Testitapaus TCID0021 Videopuhelu)
+* [Testitapaus TCID0022](Testitapaus TCID0022 Videopuhelu)
 
 ### Status/Aikataulu/Roadmap
 
