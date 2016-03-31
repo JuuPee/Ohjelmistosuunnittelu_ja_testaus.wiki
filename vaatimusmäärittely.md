@@ -108,7 +108,7 @@ ohjelmiston osa-alueita
   * Vaatimuksena : liitettävien laitteiden asennus onnistuu kotona 
   * Testauksessa huomioitavaa: 
 
-### [Automaattinen ruokinta]()
+### [Automaattinen ruokinta](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Automaattinen-ruokinta-ja-vesi-(use-case))
 
   * Ruokintalaite
   * Vaatimuksena : täsmällisyys(määrät ja aika)
