@@ -1,44 +1,36 @@
-# Ominaisuus - Lisälaitteiden ohjaustoiminto
+# Ominaisuus - Automaattinen ruokinta ja vesi
 * Ominaisuuden vastuuhenkilö: Juha-Pekka Tiirikainen
 * Status Ehdotus
 
 ### Kuvaus
-
-Mahdollisten lisälaitteiden ohjauksen mahdollistava laite. Esimerkiksi nakkisinko.
+Elukka saa automaattisesti ruokaa ja vettä ennalta määritettyinä aikoina.
 
 
 ### Käyttötapaukset (Use Cases)
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Nakkisinko](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Nakkisinko-(use-case))
+* [Automaattinen ruokinta ja vesi](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Automaattinen-ruokinta-ja-vesi-(use-case))
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että voin antaa eläimelleni herkkuja, vaikka en itse kotona olisikaan._
-* _Ylläpitäjänä haluan, sinko on helppo ylläpidettävä._
-
-
-### Käyttöliittymänäkymä/mock
-
-[Applikaation esimerkkitoiminta](https://www.fluidui.com/editor/live/preview/p_bZpgtZMFLKqvTy3oWphyQdilT4zrE1TM.1457622956989)
-
+* _Käyttäjänä haluan, että saa ruokansa silloin, kun haluan, vaikka en itse kotona olisikaan._
+* _Ylläpitäjänä haluan, automaatti on helppo ylläpidettävä._
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Liitettävien laitteiden asennus onnistuu kotona
-* Käyttäjä näkee tarvittaessa ruudulla eläimensä, kun haluaa antaa tälle herkkuja.
+* Automaattiin on helppo asettaa haluamansa arvot ruualle ja vedelle.
+* Automaatti ilmoittaa sovellukseen, kun ruoka alkaa olla vähissä.
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Singon käyttämisen ja itse toteutuksen suurin mahdollinen viive < 1 s
-* Sinko ei saa ampua liian kovaa
+* Automaatin ruokasäiliön on oltava tarpeeksi iso isollekin elukalle.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Singolla ei saa olla liikaa voimaa
+* Automaatin on annettava oikeat määrät eineksiä.
 
 
 ### Testauksessa huomioitavaa:
