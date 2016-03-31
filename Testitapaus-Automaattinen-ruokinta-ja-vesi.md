@@ -40,6 +40,7 @@ PetCapsulen ruoka- ja vesikupit ovat tyhjät, automaattiin on määritelty annet
 ### Huomioitava testin aikana
 
  * *Huomioi:*  Automaatin antaman ruoan/veden määrä ei saa ylittyä 1 desiä.
+ * *Huomioi:*  Automaatti toimii ajallaan.
 
 ### Testin lopputilanne (End-State)
 
