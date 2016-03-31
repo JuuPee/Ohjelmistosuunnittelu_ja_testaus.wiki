@@ -18,6 +18,6 @@
 
 ### PetCapsulen hallinta
 
-   * [Automaattinen ruokinta ja vesi](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Automaattinen-ruokinta-ja-vesi-(use-case))
- * [Nakkisinko](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Nakkisinko-(use-case))
-   * [Radio ja äänitteet](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Radio-ja-%C3%A4%C3%A4nitteet-(use-case))
+* [Automaattinen ruokinta ja vesi](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Automaattinen-ruokinta-ja-vesi-(use-case))
+* [Nakkisinko](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Nakkisinko-(use-case))
+* [Radio ja äänitteet](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Radio-ja-%C3%A4%C3%A4nitteet-(use-case))
