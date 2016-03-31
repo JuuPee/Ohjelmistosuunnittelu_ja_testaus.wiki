@@ -29,7 +29,7 @@ PetCapsulen ruoka- ja vesikupit ovat tyhjät, automaattiin on määritelty annet
 
 ### Testiaskeleet (Test Steps)
 
-## Toista seuraavat testiaskeleet singon voimakkuusasteilla 50% ja 100%
+## Toista seuraavat testiaskeleet automaatilla
 | Askel | Toiminta | Lopputulos  | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 | 1. | Asetetaan automaatille aika, jolloin sen kuuluu toimia. | Aika ja määrät asetettu.  |
