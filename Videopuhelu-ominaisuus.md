@@ -32,7 +32,7 @@ Mahdollisuus videopuheluun PetCapsule-häkin kanssa.
 * Käyttäjä kuulee lemmikin.
 * Käyttäjä voi valita mille lemmikille soittaa, jos useita PetCapsule-häkkejä.
 * Käänneltävyys(180 astetta ylös-alas ja oikealle ja vasemmalle).
-* Zoom.
+* Käyttäjä voi zoomata videota.
 * Säädettävä äänenvoimakkuus.
 * Sovelluksen etusivulta(sovellukseen kirjautuneena) videopuhelun aloitus vaatii enintään kolme painallusta.
 
