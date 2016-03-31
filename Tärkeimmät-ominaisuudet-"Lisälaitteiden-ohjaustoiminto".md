@@ -45,6 +45,10 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 
+### Testit 
+* [Testitapaus TCID1234](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/TCID1234)
+* [Testitapaus TCID1235](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/TCID1235)
+
 
 
 
