@@ -107,7 +107,7 @@ ohjelmiston osa-alueita
   * Tarkistetaan teknisten laitteiden toiminnallisuus
 
 
-### Lisälaitteiden ohjaustoiminto 
+### [Lisälaitteiden ohjaustoiminto](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/T%C3%A4rkeimm%C3%A4t-ominaisuudet-%22Lis%C3%A4laitteiden-ohjaustoiminto%22) 
 
   * Häkkiin voi liittää laitteita ja ohjata/käyttää niitä 
   * Vaatimuksena : liitettävien laitteiden asennus onnistuu kotona 
