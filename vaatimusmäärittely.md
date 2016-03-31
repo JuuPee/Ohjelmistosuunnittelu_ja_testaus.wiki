@@ -120,7 +120,7 @@ ohjelmiston osa-alueita
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001| Nakkisingon ammus ei lävistä koiraa. | Toiminnnallinen | JP | P1 |
+|VAT0001| Nakkisingon ammus ei lävistä koiraa. | Toiminnnallinen | Nakkisinko Lisälaite | JP | P1
 |VAT0002|  |  |  |  |
 |VAT0003|  |  |  |  |
 
