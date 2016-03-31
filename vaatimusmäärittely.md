@@ -118,12 +118,11 @@ ohjelmiston osa-alueita
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
-
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Palvelun täytyy toimia Windows Phonessa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Palvelun täytyy toimia iPAD 3> | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|VAT0001| Nakkisingon ammus ei lävistä koiraa. | Toiminnnallinen | JP | P1 |
+|VAT0002|  |  |  |  |
+|VAT0003|  |  |  |  |
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 
@@ -131,9 +130,9 @@ ohjelmiston osa-alueita
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0201|  |  |  |  |
+|VAL0202|  |  |  |  |
+|VAL0203|  |  |  |  |
 
 
 
