@@ -1,17 +1,10 @@
 ## Käyttötapaukset
 
+## PetCapsule käyttöönotto
 ![](https://www.lucidchart.com/publicSegments/view/a4017262-e3dc-489a-8540-431af4ba5792/image.png)
-### Käyttötapaus 1
-
-   * [Verkkoon liittäminen](usecase1)
-
-### Käyttötapaus 2
-
-   * [Tunnusten tekeminen](usecase2)
-
-### Käyttötapaus 3
-
-   * [Mobiilisovelluksen käyttöönotto](usecase3)
+   * [Verkkoon liittäminen](Verkkoon liittäminen (use case))
+   * [Tunnusten tekeminen](Tunnusten tekeminen (use case))
+   * [Mobiilisovelluksen käyttöönotto](Mobiilisovelluksen käyttöönotto (use case))
 
 ![](https://www.lucidchart.com/publicSegments/view/8e8f6c79-ad5e-4fa4-b200-24452fccee91/image.png)
 
