@@ -98,7 +98,7 @@ ohjelmiston osa-alueita
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-### Videopuhelu
+### [Videopuhelu](Videopuhelu ominaisuus)
 
   * Videollinen yhteys häkkiin 
   * Vaatimukset : 1 - 10 ms viive, käänneltävyys(180 astetta ylös-alas ja oikealle ja vasemmalle) 
