@@ -33,7 +33,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Singon käyttämisen ja itse toteutuksen suurin mahdollinen viive < 1 s
-* 
+* Sinko ei saa ampua liian kovaa
 
 ### Ominaisuuteen liittyvät rajaukset
 
@@ -46,10 +46,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 
 
-### Status/Aikataulu/Roadmap
 
-| Status | |
-|:----:|:----:|
-|  | - |
 
 
