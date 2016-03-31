@@ -43,5 +43,5 @@
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Videopuhelun latautumiseen meni =< 10 sekuntia
-FAIL Videopuhelun latautumiseen meni  > 10 sekuntia
+* PASS Videopuhelun latautumiseen meni =< 10 sekuntia
+* FAIL Videopuhelun latautumiseen meni  > 10 sekuntia
