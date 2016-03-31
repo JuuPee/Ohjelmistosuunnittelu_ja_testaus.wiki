@@ -48,6 +48,10 @@ Mahdollisuus videopuheluun PetCapsule-häkin kanssa.
 
 * Videopuhelun latautumiseen vaikuttavat asiat.
 
+### Testit
+
+*[Teestitapaus TCID002](Testitapaus TCID0022 Videopuhelu)
+
 ### Status/Aikataulu/Roadmap
 
 | Status | |
