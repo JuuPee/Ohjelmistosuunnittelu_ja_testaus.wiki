@@ -26,7 +26,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Automaatin ruokasäiliön on oltava tarpeeksi iso isollekin elukalle.
+* Automaatin ruokasäiliön tulee olla ainakin 100 litraa.
 
 ### Ominaisuuteen liittyvät rajaukset
 
