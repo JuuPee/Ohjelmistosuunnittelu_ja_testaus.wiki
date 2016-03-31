@@ -100,11 +100,6 @@ ohjelmiston osa-alueita
 
 ### [Videopuhelu](Videopuhelu ominaisuus)
 
-  * Videollinen yhteys häkkiin 
-  * Vaatimukset : 1 - 10 ms viive, käänneltävyys(180 astetta ylös-alas ja oikealle ja vasemmalle) 
-  * Kuva ruudulla, zoom, säädettävä äänenvoimakkuus
-  * Prototyyppi näkymä?
-  * Tarkistetaan teknisten laitteiden toiminnallisuus
 
 
 ### [Lisälaitteiden ohjaustoiminto](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/T%C3%A4rkeimm%C3%A4t-ominaisuudet-%22Lis%C3%A4laitteiden-ohjaustoiminto%22) 
