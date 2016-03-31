@@ -83,8 +83,6 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
-Millaisiin osa-alueiseiin voidaan suunniteltu palvelu jakaa. Alla esimerkkejä
-
 Eri sovellusversiot
 
   * Työpöytäsovellus, PC/MAC
@@ -94,9 +92,8 @@ ohjelmiston osa-alueita
 
   * Hallintapaneeli
   * Tietokanta-palvelut
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  * Käyttöliittymät 
+  * Autentikointi 
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
@@ -110,25 +107,22 @@ ohjelmiston osa-alueita
   * Tarkistetaan teknisten laitteiden toiminnallisuus
 
 
-### Lisälaitteiden ohjaustoiminto :+1: 
+### Lisälaitteiden ohjaustoiminto 
 
-  * Häkkiin voi liittää laitteita
-  * Liitännät, 
-  * Vaatimuksena : 
-  * Osalliset-vaatimukset : :+1:  
-  * Prototyyppi näkymä?
+  * Häkkiin voi liittää laitteita ja ohjata/käyttää niitä 
+  * Vaatimuksena :
+  * liitettävien laitteiden asennus onnistuu kotona 
   * Testauksessa huomioitavaa: 
+  * 
 
 ### Automaattinen ruokinta
 
   * Ruokintalaite
   * Vaatimuksena : täsmällisyys(määrät ja aika)
-  * lusikka/lapio, annostelija
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Testauksessa huomioitavaa : 
+  * 
 
-### [Mobiilisovellus](Ominaisuus1) - :+1: 
+### [Mobiilisovellus](Ominaisuus1) - 
 
   * Videopuhelu, ruokinta, status
   * Kirjautuminen käyttäjätunnuksilla, unohtuneen salasanan palautus, videopuhelu, nakkisinko, statuksen seuranta.
