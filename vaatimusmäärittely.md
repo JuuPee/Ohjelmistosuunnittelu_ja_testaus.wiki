@@ -67,14 +67,6 @@ Mitä alustavasti tullaan tekemään ja milloin ?
 
 ![](https://www.lucidchart.com/publicSegments/view/436102d2-18b0-4373-b0b5-5ffd3fd7b9b9/image.png)
 
-### Yleinen palvelun asiakaspolku (General Customer Journey)
-
-![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
-
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-
-
 
 
 ### Asiakaspolku(Customer Journey Maps)
@@ -85,7 +77,6 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 Eri sovellusversiot
 
-  * Työpöytäsovellus, PC/MAC
   * Mobiilisovellus, Android/iOS
 
 ohjelmiston osa-alueita
@@ -100,6 +91,7 @@ ohjelmiston osa-alueita
 
 ### [Videopuhelu](Videopuhelu ominaisuus)
 
+* Mahdollisuus videopuheluun PetCapsule-häkin kanssa.
 
 
 ### [Lisälaitteiden ohjaustoiminto](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/T%C3%A4rkeimm%C3%A4t-ominaisuudet-%22Lis%C3%A4laitteiden-ohjaustoiminto%22) 
@@ -124,18 +116,9 @@ ohjelmiston osa-alueita
 
 [Käyttötapaukset](Käyttötapaukset)
 
-## Tunnistetut riskit (Risks)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Käyttäjämäärän äkillinen lisääntyminen, esim poikkeustilanteen aikana | - | P1 |
-|RISK002| Palvelun käytettävyys heikkenee kovan kuormituksen aikana | Toiminnnallinen |  | P5 |
-|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | Toiminnnallinen | - | P3 |
-
 
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
-
 
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
@@ -157,51 +140,7 @@ ohjelmiston osa-alueita
 
 
 
-
 ### Käytettävyys
 
 
 ## Käyttöliittymä prototyyppi
-
-### Prototyypin esittely
-### Tarvittavat tiedot prototyypin tarkasteluun
-## Linkki prototyyppiin
-## Yhteyshenkilö
-
-
-## Palvelun/ohjelmiston arkkitehtuuri
-
-![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
-
-### Luokkaehdokkaat (Class proposal)
-
-![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
-
-### Luokkamalli (Class Diagram)
-
-![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
-
-### Toiminta kuvaus (Sequence Diagram)
-
-![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
-
-### Sijoittelunäkymä (Deployment diagram
-
-![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
-
-
-## Riskiperustainen esi-testaussuunnitelma
-
-### Tunnistetut riskit ja testikohtee
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-##  Julkaisusuunnitelma ja priorisointi
-### Priorisointi 
-### Toiminnallisuudet ja toteuttamisjärjestys
-
-## Standardit ja lähteet
-### Lähteet
-### Standardit
