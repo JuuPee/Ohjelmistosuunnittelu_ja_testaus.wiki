@@ -3,11 +3,12 @@
 Status: Hyväksytty
 ### Kuvaus
 
-Petcapsuleen pääsee käsiksi mobiililaitteella, johon kirjaudutaan PetCapsule-tunnuksilla ja josta voi seurata Capsulen statusta, aloittaa videopuhelun ja ruokkia eläintä Nakkisingolla™. 
+Petcapsuleen pääsee käsiksi mobiililaitteella, johon kirjaudutaan PetCapsule-tunnuksilla ja josta voi seurata Capsulen statusta, aloittaa videopuhelun, nähdä elukkansa tapahtumahistorian ja ruokkia eläintä Nakkisingolla™. 
 
-[Statuksen seuranta] (Statuksen seuranta (use case))
-
-
+[Statuksen seuraaminen] (Statuksen seuranta (use case))
+[Videovideopuhelun aloitus](Videopuhelun aloitus (use case))
+[Tapahtumahistorian selaaminen](tapahtumahistoria (use case))
+[Nakkisingolla ampuminen](Nakkisinko (use case))
 
 ### Alustavat käyttäjätarinat (User Stories)
 
