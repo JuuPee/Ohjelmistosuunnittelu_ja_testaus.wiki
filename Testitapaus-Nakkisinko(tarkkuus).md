@@ -29,7 +29,7 @@ Sinko on käytettävissä, tarkkuuden mittarit ovat paikoillaan ja toiminnassa, 
 
 ### Testiaskeleet (Test Steps)
 
-Toista seuraavat testiaskeleet singon voimakkuusasteilla 50% ja 100%
+## Toista seuraavat testiaskeleet singon voimakkuusasteilla 50% ja 100%
  | 1.  Aseta singolle kohde | 
  | 2.  Mittaa tarkkuus | 
  | 3.  Palauta sinko alkutilaan/ammuntavalmiiksi |
