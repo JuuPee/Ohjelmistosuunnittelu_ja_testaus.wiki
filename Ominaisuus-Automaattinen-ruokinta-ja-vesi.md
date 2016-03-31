@@ -38,7 +38,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 
 ### Testit
-* [Testitapaus TCID0023](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Testitapaus-Automaattinen-ruokinta-ja-vesi)
+* [Testitapaus TCID0023](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/TCID1236)
 
 
 
