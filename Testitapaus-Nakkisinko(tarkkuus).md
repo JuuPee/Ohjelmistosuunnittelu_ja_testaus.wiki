@@ -19,7 +19,7 @@ Tarkistetaan, että sinko toimii suunnitellusti. Sinkoa on testattava valvotuiss
 
 ### Linkit
 
-  * Vaatimus: [REQID0001]() Nakkisingon on oltava tarpeeksi tarkka.
+  * Vaatimus: Nakkisingon on oltava tarpeeksi tarkka.
   * Käyttötapaus: [Nakkisinko](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/Nakkisinko-(use-case))
   * Ominaisuus: [Ominaisuus - Lisälaitteiden ohjaustoiminto](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/T%C3%A4rkeimm%C3%A4t-ominaisuudet-%22Lis%C3%A4laitteiden-ohjaustoiminto%22)
 
