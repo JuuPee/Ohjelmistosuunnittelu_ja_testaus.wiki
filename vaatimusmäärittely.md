@@ -62,9 +62,6 @@ Mitä alustavasti tullaan tekemään ja milloin ?
 * [Persoona 7](Persoona 7)
 * [Persoona 8](Persoona 8)
 * [Persoona 9](Persoona 9)
-* [Eläin](Eläin)
-
-
 
 ### Sidosryhmäkartta (Stakeholder map)
 
