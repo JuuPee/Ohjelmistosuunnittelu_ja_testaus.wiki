@@ -106,15 +106,19 @@ ohjelmiston osa-alueita
 
 [Käyttötapaukset](Käyttötapaukset)
 
+## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
+| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | 
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+|VAT0003| Sovellukseen voi kirjautua Facebook-tunnuksilla | Toiminnallinen | Mobiilisovellus | PH |
 
 ## Tunnistetut ei-toiminnnalliset vaatimukset (Nonfunctional Requirements)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001| Nakkisingon ammus ei lävistä koiraa. | Toiminnnallinen | Nakkisinko Lisälaite | JP | 
-|VAT0002| Sovelluksen toimittava Android 4.0/iOS 5 ja uudemissa versioissa | Toiminnallinen | Mobiilisovellus | PH |
-|VAT0003| Sovellukseen voi kirjautua Facebook-tunnuksilla | Toiminnallinen | Mobiilisovellus | PH |
+|VAT0001| Nakkisingon ammus ei lävistä koiraa. | Ei-toiminnnallinen | Nakkisinko Lisälaite | JP | 
+|VAT0002| Sovelluksen toimittava Android 4.0/iOS 5 ja uudemissa versioissa | Ei-toiminnallinen | Mobiilisovellus | PH |
+|  |  |  |  |  |
 
 
 
