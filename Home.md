@@ -108,7 +108,7 @@ ohjelmiston osa-alueita
 
 
 
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
+## Tunnistetut ei-toiminnnalliset vaatimukset (Nonfunctional Requirements)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
