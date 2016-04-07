@@ -118,7 +118,7 @@ ohjelmiston osa-alueita
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAT0001| Nakkisingon ammus ei lävistä koiraa. | Ei-toiminnnallinen | Nakkisinko Lisälaite | JP | 
 |VAT0002| Sovelluksen toimittava Android 4.0/iOS 5 ja uudemissa versioissa | Ei-toiminnallinen | Mobiilisovellus | PH |
-|  |  |  |  |  |
+| VAT003 | Yhdellä käyttäjätunnuksella vois olla useampi Pet Capsule käytössä samaan aikaan | Ei-toiminnallinen | Yleinen | PH |
 
 
 
