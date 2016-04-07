@@ -101,9 +101,6 @@ ohjelmiston osa-alueita
   * Videopuhelu, ruokinta, status
   * Kirjautuminen käyttäjätunnuksilla, unohtuneen salasanan palautus, videopuhelu, nakkisinko, statuksen seuranta.
 
-### [Jiipeen itkuhälytin ja äänitteet]()
-
- * Jiipee voi itkee jos ei oo videopuhelusta kaikki
 
 ## Käyttötapaukset (Use Cases)
 
