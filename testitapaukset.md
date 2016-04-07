@@ -1,1 +1,1 @@
-[TCID1221](Testitapaus - Videopuhelu (käytön yksinkertaisuus)
+[TCID1221](Testitapaus - Videopuhelu - käytön yksinkertaisuus)
