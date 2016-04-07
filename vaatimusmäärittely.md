@@ -135,3 +135,5 @@ ohjelmiston osa-alueita
 
 ## [Käyttöliittymä prototyyppi](https://www.fluidui.com/editor/live/preview/p_Ty5JhW4Ryw4T642eUSJwQsMLneCoNmLh.1458224073460)
 
+### [Testitapaukset](testitapaukset)
+
