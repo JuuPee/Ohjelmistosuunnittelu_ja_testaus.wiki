@@ -58,7 +58,7 @@ Mitä alustavasti tullaan tekemään ja milloin ?
 
 ### Sidosryhmäkartta (Stakeholder map)
 
-![](https://www.lucidchart.com/publicSegments/view/436102d2-18b0-4373-b0b5-5ffd3fd7b9b9/image.png)
+![](https://www.lucidchart.com/publicSegments/view/007673e4-33a6-4a11-b4e1-ac6dac100e75/image.png)
 
 
 ### Asiakaspolku(Customer Journey Maps)
