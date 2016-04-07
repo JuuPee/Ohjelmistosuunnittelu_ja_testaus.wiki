@@ -116,8 +116,8 @@ ohjelmiston osa-alueita
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAT0001| Nakkisingon ammus ei lävistä koiraa. | Toiminnnallinen | Nakkisinko Lisälaite | JP | 
-|VAT0002|  |  |  |  |
-|VAT0003|  |  |  |  |
+|VAT0002| Sovelluksen toimittava Android 4.0/iOS 5 ja uudemissa versioissa | Toiminnallinen | Mobiilisovellus | PH |
+|VAT0003| Sovellukseen voi kirjautua Facebook-tunnuksilla | Toiminnallinen | Mobiilisovellus | PH |
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 
